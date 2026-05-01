@@ -3,6 +3,30 @@ body {
   font-weight: 300;
 }
 
+.github-ribbon {
+  background: #121621;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .35);
+  color: white;
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 28px;
+  position: absolute;
+  right: -38px;
+  text-align: center;
+  text-decoration: none;
+  top: 22px;
+  transform: rotate(45deg);
+  width: 160px;
+  z-index: 10;
+}
+
+.github-ribbon:hover,
+.github-ribbon:focus {
+  background: #008CBA;
+  color: white;
+}
+
 .brand {
   color: #444;
   font-size: 21px;
